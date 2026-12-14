@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    list-style: none;
+    text-decoration: none;
+}
+
+
+header{
+    display:flex;
+    background-color: navy;
+    justify-content: space-between;
+    align-items:end;
+    height: 5em;
+}
+
+header nav ul {
+    display:flex;
+    flex-direction: row;
+    
+}
+
+
+a{
+    background-color: orangered;
+    color: antiquewhite;
+    padding: 1px 10px;
+    
+    
+}

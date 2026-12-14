@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEPSE Online trading Systemn</title>
+  </head>
+  <body>
+    <from action="" method="POST">
+      <div class="form_container">
+        <h3>General Details</h3>
+        <!-- form field  -->
+        <div class="formfield">
+          <label for="referrredby">Referred By</label>
+          <input type="text" placeholder="Client Code" required />
+        </div>
+        <div class="formfield">
+          <label for="clienttpye">Client Type</label>
+          <select name="clienttype" id="clienttype">
+            <option value="individual">Individual</option>
+            <option value="coorporate">Coorporate</option>
+            <option value="mutualfunds">Mutual Funds</option>
+          </select>
+        </div>
+        <div class="formfield">
+          <label for="refe"
+            >Mobile Number<span style="color: red">*</span></label
+          >
+          <input type="text" placeholder="Mobile Number" required />
+        </div>
+        <div class="formfield">
+          <label for="onlineoffline"
+            >Online/Offline<span style="color: red">*</span></label
+          >
+          <input type="radio" required /> Online
+        </div>
+        <div class="formfield">
+          <label for="memberbranch"
+            >Member Branch<span style="color: red">*</span></label
+          >
+          <select name="memberbranch" id="memberbranch">
+            <option value="individual">Kathmandu</option>
+            <option value="coorporate">Pokhara</option>
+            <option value="mutualfunds">Birtamode</option>
+          </select>
+        </div>
+        <div class="formfield">
+          <label for="onlineoffline">PAN Number</label>
+          <input type="text" placeholder="PAN Number" required />
+        </div>
+        <div class="formfield">
+          <label for="onlineoffline"
+            >Email<span style="color: red">*</span></label
+          >
+          <input type="text" placeholder="Email" required />
+        </div>
+      </div>
+    </from>
+  </body>
+</html>
